@@ -1,0 +1,51 @@
+.colophon {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 0;
+  border-radius: 0;
+  font-family: var(--mono);
+  font-size: 22px;
+  font-style: italic;
+  letter-spacing: -0.005em;
+  position: relative;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.button:hover {
+  background: var(--vermillion);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button[data-running="true"] {
+  background: var(--vermillion);
+}
+
+.label {
+  position: relative;
+  z-index: 1;
+}
+
+.key {
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: 12px;
+  padding: 2px 7px;
+  border: 1px solid var(--paper);
+  border-radius: 2px;
+  letter-spacing: 0.06em;
+}

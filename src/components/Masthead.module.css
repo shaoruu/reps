@@ -1,0 +1,66 @@
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  gap: 24px;
+}
+
+.mark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+}
+
+.glyph {
+  font-family: var(--mono);
+  font-style: italic;
+  font-size: 28px;
+  color: var(--vermillion);
+  line-height: 1;
+}
+
+.name {
+  font-family: var(--mono);
+  font-style: italic;
+  font-size: 28px;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.meta {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 18px;
+  color: var(--ink-muted);
+}
+
+.spacer {
+  width: 12px;
+  height: 1px;
+  background: var(--ink-faint);
+  align-self: center;
+  display: inline-block;
+}
+
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  transition: color 120ms ease;
+}
+
+.link:hover,
+.link[data-active="true"] {
+  color: var(--vermillion);
+}
